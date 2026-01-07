@@ -1,0 +1,20 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<h2>Attendance Dashboard</h2>
+<p style="text-align:center;">Date: {{DATE}}</p>
+<form method="POST" action="/mark">
+<table>
+<tr><th>Reg No</th><th>Name</th><th>Status</th></tr>
+{{ROWS}}
+</table>
+<button>Submit Attendance</button>
+</form>
+<a href="/export">Export Absentees PDF</a>
+</body>
+</html>
